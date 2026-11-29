@@ -1,3 +1,8 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0%;
+}
 @font-face {
   font-family: "TTLakes";
   src: url(./font/TTLakesCompressed-DemiBold.ttf) format("opentype");
@@ -6,9 +11,8 @@
 }
 
 body {
-  box-sizing: border-box;
-  margin: 0;
   font-family: "TTLakes", sans-serif;
+  background-color: #f8f8f8;
 }
 
 img {
@@ -16,24 +20,48 @@ img {
   height: auto;
 }
 
-.container {
-  max-width: 320px;
-  margin: 0 auto;
-  padding: 30px 15px;
+.tv-icon {
+  display: none;
+  gap: 15px;
+  position: relative;
+  left: 63%;
+  font-size: 25px;
 }
 
-@media (max-width: 320px) {
+.icontv {
+  position: relative;
+  top: 20%;
+  min-width: 35px;
 }
 
 .icons {
   display: flex;
-  justify-content: space-between;
+  gap: 15px;
+  height: 30px;
 }
 
-.container__text {
+@media (min-width: 769px) {
+  .icons {
+    display: none;
+  }
+
+  .tv-icon {
+    display: flex;
+  }
+}
+
+.container {
+  display: block;
+
+  padding: 15px 0 0 0;
+}
+
+.container--second {
+  display: inline-block;
   font-size: 30px;
-  display: flex;
-  margin: auto;
+
+  position: fixed;
+  top: 2.5%;
 }
 
 .container__text::before {
@@ -47,8 +75,31 @@ img {
   right: 10px;
 }
 
-.container--second {
-  background-color: #f8f8f8;
-  height: 100vh;
-  padding: 20px 0;
+.info {
+  padding: 20px 15px;
+}
+.menu__list {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  position: absolute;
+}
+
+
+
+.info-content {
+  display: block;
+}
+
+.info-content__text {
+  width: 490px;
+  position: relative;
+  top: 160px;
+  left: 20px;
+}
+
+.content__background {
+  position: absolute;
+  top: 179px;
+  left: 561px;
 }
