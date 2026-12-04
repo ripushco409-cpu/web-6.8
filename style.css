@@ -12,8 +12,6 @@ body {
   background-color: #f8f8f8;
   height: 100vh;
   max-height: 100vh;
-  overflow-y: hidden;
-  overflow-x: hidden;
 }
 @font-face {
   font-family: "TTLakes-bold";
@@ -53,7 +51,7 @@ body {
 }
 .icons--mobile {
   display: flex;
-  gap: 15px;
+  width: 100%;
 }
 
 .container {
@@ -67,7 +65,9 @@ body {
 .tv-icon {
   display: none;
   gap: 15px;
-  font-size: 25px;
+  font-size: 16px;
+  font-family: "TTlakes-medium";
+  font-weight: 500;
 }
 
 .icontv {
@@ -142,18 +142,18 @@ body {
 }
 .content__text--2 {
   display: inline-block;
-  width: 288px;
+  width: 100%;
   height: 80px;
-  padding-left: 15px;
+  padding: 0 15px 0 15px;
   font-family: "TTLakes-regular", sans-serif;
   font-size: 13px;
 }
 .content__text--1,
 .content__text--3 {
   display: inline-block;
-  width: 288px;
+  width: 100%;
   height: 90px;
-  padding-left: 15px;
+  padding: 0 15px 0 15px;
   font-family: "TTLakes-regular", sans-serif;
   font-size: 13px;
 }
@@ -170,7 +170,6 @@ body {
 
 .text-last {
   display: inline-block;
-  padding: 0 0 45px 30px;
 }
 .text-last__text-next--ipad {
   display: inline-block;
@@ -178,9 +177,6 @@ body {
   font-family: "TTLakes-medium", sans-serif;
 }
 
-.content__text--2 {
-  display: flex;
-}
 .icons__pic--none {
   display: flex;
 }
@@ -197,7 +193,7 @@ body {
   }
 
   .icons--mobile {
-    justify-content: center;
+    justify-content: space-between;
   }
 
   .icons__pic--1,
@@ -208,7 +204,7 @@ body {
   }
 }
 
-@media (min-width: 600px) {
+@media (min-width: 767px) {
   .grid-box--3 {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -232,6 +228,9 @@ body {
     min-width: 0;
   }
 
+  .content__text--2 {
+    display: flex;
+  }
   .icons--mobile {
     display: flex;
     flex-direction: row;
@@ -282,10 +281,15 @@ body {
   .tv-icon {
     display: flex;
     margin-left: auto;
-    font-family: "TTlakes-medium";
-    font-size: 20px;
+    padding-right: 15px;
   }
 
+  .icontv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+  }
   .text-last {
     padding-left: 60px;
     padding-top: 50px;
