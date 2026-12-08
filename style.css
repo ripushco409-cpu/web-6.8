@@ -105,6 +105,8 @@ body {
 .menu {
   display: flex;
   font-family: "TTLakes", sans-serif;
+  width: 100%;
+  overflow: auto;
 }
 
 .menu__list {
